@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jooraking.in/sitemap.xml

@@ -1,45 +1,31 @@
 /*
   JOORA KING - SITE SETTINGS
-  Edit this file to change prices, minimum order, contact details,
-  payment mode and the colour list. No other file needs to change.
+  Edit this file to change size prices, minimum order, WhatsApp number,
+  contact details and the colour list. No other file needs to change.
 */
 window.JK = {
   brand: {
     name: 'Joora King',
-    legalName: 'Your Registered Business Name',   // shown in footer and policy pages
+    legalName: 'Joora King',   // shown in footer and policy pages
+    phone: '+91 99967 55666',
     email: '',        // e.g. 'orders@jooraking.in'  (leave empty to hide)
-    phone: '',        // e.g. '+91 98765 43210'
-    whatsapp: '',     // digits only with country code, e.g. '919876543210'
     address: '',      // full business address
     gstin: '',        // e.g. '03ABCDE1234F1Z5'
     instagram: ''     // full profile URL
   },
 
-  price: {
-    mrp: 800,         // struck-through price
-    sale: 600,        // price the customer pays per unit (prepaid, tax and shipping included)
-    moq: 10,          // minimum units per order (any mix of colours and sizes)
-    currency: '₹'
-  },
+  /* Order channel: all orders are sent to this WhatsApp number. Digits only, with country code. */
+  whatsapp: '919996755666',
+  domain: 'jooraking.in',
 
-  /*
-    PAYMENT
-    mode 'demo'     : shows a sample confirmation, takes no money. Use for the sales demo.
-    mode 'razorpay' : opens Razorpay Checkout. Needs the serverless functions in /netlify/functions
-                      and the keys set as environment variables (see README.md).
-    razorpayKeyId is the PUBLIC key id (starts with rzp_live_ or rzp_test_). Never put the secret here.
-  */
-  payment: {
-    mode: 'demo',
-    razorpayKeyId: '',
-    createOrderUrl: '/.netlify/functions/create-order',
-    verifyUrl: '/.netlify/functions/verify-payment'
-  },
+  /* Minimum units per order. Any mix of colours and sizes counts toward it. */
+  moq: 7,
+  currency: '\u20B9',
 
   sizes: {
-    S: { name: 'Small',  age: 'Age 4-7' },
-    M: { name: 'Medium', age: 'Age 8-11' },
-    L: { name: 'Large',  age: 'Age 12-15' }
+    S: { name: 'Small',  age: 'Age 4-7',  price: 50 },
+    M: { name: 'Medium', age: 'Age 8-11', price: 60 },
+    L: { name: 'Large',  age: 'Age 12-15', price: 70 }
   },
 
   families: {

@@ -1,9 +1,0 @@
-{
-  "name": "joora-king-site",
-  "private": true,
-  "version": "1.0.0",
-  "description": "Joora King storefront. Static site with Razorpay serverless functions.",
-  "dependencies": {
-    "razorpay": "^2.9.2"
-  }
-}
