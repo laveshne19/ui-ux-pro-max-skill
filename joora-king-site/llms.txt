@@ -1,0 +1,23 @@
+# Joora King
+
+> Joora King sells string patkas (cotton head coverings with ties) for young Singhs, boys aged 4 to 15. One design in 45 colours and three sizes. Orders are taken on WhatsApp.
+
+## Key facts
+
+- Product: string patka, 100% cotton, easy-tie cotton strings, sold as a pack of 1
+- Sizes and prices (per patka, Indian rupees): Small (age 4-7) ₹50, Medium (age 8-11) ₹60, Large (age 12-15) ₹70
+- Minimum order: 7 units per order, any mix of colours and sizes
+- Colours (45): White, Ivory, Cream, Beige, Camel, Silver, Lavender Grey, Charcoal, Black, Navy Blue, Royal Blue, Surmai, Sky Blue, Powder Blue, Ice Blue, Teal, Turquoise, Scarlet Red, Crimson, Cherry Red, Maroon, Wine, Rani Pink, Rose Pink, Baby Pink, Blush, Salmon, Peach, Sage Green, Pista Green, Mint, Lime, Olive, Forest Green, Bottle Green, Kesari, Burnt Orange, Basanti, Mustard, Lemon, Butter, Lilac, Orchid, Chocolate Brown, Coffee
+- How to order: build a bag on the website, then send it on WhatsApp +919996755666. Delivery and payment are confirmed over WhatsApp. The website does not take payments.
+- Website: https://jooraking.in/
+
+## Pages
+
+- [Home and collection](https://jooraking.in/): product details, sizes, all colours, ordering steps and FAQ
+- [Shipping and returns](https://jooraking.in/shipping-returns.html): how delivery is confirmed and what to do if an item arrives damaged
+- [Terms of sale](https://jooraking.in/terms.html): prices and minimum order
+- [Privacy policy](https://jooraking.in/privacy.html): what details are received when you order
+
+## Contact
+
+- WhatsApp: +919996755666 (https://wa.me/919996755666?text=Hello%20Joora%20King)

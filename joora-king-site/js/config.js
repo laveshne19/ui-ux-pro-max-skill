@@ -17,6 +17,7 @@ window.JK = {
   /* Order channel: all orders are sent to this WhatsApp number. Digits only, with country code. */
   whatsapp: '919996755666',
   domain: 'jooraking.in',
+  url: 'https://jooraking.in',
 
   /* Minimum units per order. Any mix of colours and sizes counts toward it. */
   moq: 7,
