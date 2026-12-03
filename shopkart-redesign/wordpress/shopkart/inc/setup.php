@@ -159,7 +159,7 @@ add_action(
 add_filter(
 	'wp_script_attributes',
 	function ( $attr ) {
-		if ( isset( $attr['id'] ) && 0 === strpos( $attr['id'], 'shopkart' ) ) {
+		if ( isset( $attr['id'] ) && preg_match( '/^(shopkart|jquery-core|jquery-migrate)/', $attr['id'] ) ) {
 			$attr['data-no-optimize'] = '1';
 			$attr['data-no-defer']    = '1';
 			$attr['data-cfasync']     = 'false';
@@ -170,7 +170,7 @@ add_filter(
 add_filter(
 	'wp_inline_script_attributes',
 	function ( $attr ) {
-		if ( isset( $attr['id'] ) && 0 === strpos( $attr['id'], 'shopkart' ) ) {
+		if ( isset( $attr['id'] ) && preg_match( '/^(shopkart|jquery-core|jquery-migrate)/', $attr['id'] ) ) {
 			$attr['data-no-optimize'] = '1';
 			$attr['data-no-defer']    = '1';
 			$attr['data-cfasync']     = 'false';
