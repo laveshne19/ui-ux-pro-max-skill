@@ -700,3 +700,6 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;line-height:1.05;let
 .sk-form input,.sk-form textarea{min-height:48px;padding:10px 14px;border:1px solid var(--line-2);border-radius:12px;font:inherit}
 .sk-form textarea{min-height:140px}
 .sk-form .hp{position:absolute;left:-9999px}
+
+/* narrow phones: keep the cart in view (account is in the menu drawer) */
+@media(max-width:480px){.hdr a.icon-btn[aria-label="My account"]{display:none}}
