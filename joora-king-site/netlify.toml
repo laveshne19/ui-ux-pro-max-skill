@@ -1,0 +1,3 @@
+# Netlify settings. Security and cache headers are in the _headers file.
+[build]
+  publish = "."

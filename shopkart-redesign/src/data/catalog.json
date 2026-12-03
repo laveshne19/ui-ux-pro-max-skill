@@ -1,0 +1,5054 @@
+[
+ {
+  "id": 482,
+  "slug": "noise-master-buds-2",
+  "name": "Noise Master Buds 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 9999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Sound by Bose"
+   },
+   {
+    "t": "Adaptive ANC"
+   },
+   {
+    "t": "360° Spatial audio"
+   },
+   {
+    "t": "LHDC 5.0"
+   },
+   {
+    "t": "Motion Control"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p482-0.webp",
+    "w": 205,
+    "h": 265,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p482-1.webp",
+    "w": 248,
+    "h": 333,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-master-buds-2/"
+ },
+ {
+  "id": 481,
+  "slug": "noise-master-buds",
+  "name": "Noise Master Buds",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 7999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Sound by Bose"
+   },
+   {
+    "t": "LHDC support"
+   },
+   {
+    "t": "Spatial audio"
+   },
+   {
+    "t": "Google fast pairing"
+   },
+   {
+    "t": "Adaptive ANC"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p481-0.webp",
+    "w": 190,
+    "h": 226,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p481-1.webp",
+    "w": 232,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-master-buds/"
+ },
+ {
+  "id": 474,
+  "slug": "noise-20k-mah-45w-powerbank",
+  "name": "Noise 20K mAh 45W Powerbank",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "45W fast charging"
+   },
+   {
+    "t": "LED battery percentage display"
+   },
+   {
+    "t": "Integrated Type-C cable"
+   },
+   {
+    "t": "Intelligent power adjustment"
+   },
+   {
+    "t": "20,000 mAh battery"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p474-0.webp",
+    "w": 202,
+    "h": 247,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p474-1.webp",
+    "w": 250,
+    "h": 361,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-20k-mah-45w-powerbank/"
+ },
+ {
+  "id": 473,
+  "slug": "10k-mah-magsafe-compatible-powerbank",
+  "name": "10K mAh MagSafe Compatible Powerbank",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "MagSafe technology"
+   },
+   {
+    "t": "15W fast wireless charging output"
+   },
+   {
+    "t": "Built-in stand"
+   },
+   {
+    "t": "Ultra-Slim & Pocket friendly"
+   },
+   {
+    "t": "10,000 mAh battery"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p473-0.webp",
+    "w": 166,
+    "h": 219,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p473-1.webp",
+    "w": 255,
+    "h": 347,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/10k-mah-magsafe-compatible-powerbank/"
+ },
+ {
+  "id": 472,
+  "slug": "noise-10k-mah-powerbank",
+  "name": "Noise 10K mAh Powerbank",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "22.5W fast charging"
+   },
+   {
+    "t": "LED battery percentage display"
+   },
+   {
+    "t": "Integrated Type-C cable"
+   },
+   {
+    "t": "Metallic finish"
+   },
+   {
+    "t": "10,000 mAh battery"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p472-0.webp",
+    "w": 151,
+    "h": 311,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p472-1.webp",
+    "w": 250,
+    "h": 367,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-10k-mah-powerbank/"
+ },
+ {
+  "id": 471,
+  "slug": "magsafe-qi-powebank",
+  "name": "MagSafe Qi Powerbank",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "15W fast wireless charging"
+   },
+   {
+    "t": "Lightweight build"
+   },
+   {
+    "t": "0-50% in 30 mins"
+   },
+   {
+    "t": "Lower heat"
+   },
+   {
+    "t": "Life up to 3 years"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p471-0.webp",
+    "w": 166,
+    "h": 285,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p471-1.webp",
+    "w": 214,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/magsafe-qi-powebank/"
+ },
+ {
+  "id": 470,
+  "slug": "noise-air-tag",
+  "name": "Noise Air Tag",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "iOS & Android Compatible"
+   },
+   {
+    "t": "Up to 1-year battery life"
+   },
+   {
+    "t": "IPX4 splash resistance"
+   },
+   {
+    "t": "30m tracking range"
+   },
+   {
+    "t": "90 dB ring volume"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p470-0.webp",
+    "w": 161,
+    "h": 160,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p470-1.webp",
+    "w": 210,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-air-tag/"
+ },
+ {
+  "id": 459,
+  "slug": "100w-braided-cable",
+  "name": "100W Braided Cable",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 1499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "100W output at 5A"
+   },
+   {
+    "t": "Speed of 480 Mbps"
+   },
+   {
+    "t": "bend-resistant"
+   },
+   {
+    "t": "Premium braided weave"
+   },
+   {
+    "t": "1 meter length"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p459-0.webp",
+    "w": 197,
+    "h": 289,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p459-1.webp",
+    "w": 247,
+    "h": 426,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/100w-braided-cable/"
+ },
+ {
+  "id": 458,
+  "slug": "gan-charger-100w",
+  "name": "GaN Charger 100W",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "3 C-Ports"
+   },
+   {
+    "t": "Universally compatible"
+   },
+   {
+    "t": "GaN technology"
+   },
+   {
+    "t": "Premium metallic finish"
+   },
+   {
+    "t": "Dual region compatible"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p458-0.webp",
+    "w": 210,
+    "h": 173,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p458-1.webp",
+    "w": 190,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/gan-charger-100w/"
+ },
+ {
+  "id": 457,
+  "slug": "gan-charger-65w",
+  "name": "GaN Charger 65W",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50% smaller"
+   },
+   {
+    "t": "Universally compatible"
+   },
+   {
+    "t": "GaN technology"
+   },
+   {
+    "t": "Premium metallic finish"
+   },
+   {
+    "t": "Dual region compatible"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p457-0.webp",
+    "w": 198,
+    "h": 189,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p457-1.webp",
+    "w": 190,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/gan-charger-65w/"
+ },
+ {
+  "id": 456,
+  "slug": "charger-20w",
+  "name": "Charger 20W",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 4X fast charging"
+   },
+   {
+    "t": "Overvoltage protection"
+   },
+   {
+    "t": "Overheating protection"
+   },
+   {
+    "t": "Premium metallic finish"
+   },
+   {
+    "t": "Compact size"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p456-0.webp",
+    "w": 197,
+    "h": 196,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p456-1.webp",
+    "w": 190,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/charger-20w/"
+ },
+ {
+  "id": 447,
+  "slug": "gan-charger-30w",
+  "name": "GaN Charger 30W",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 1499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50% smaller"
+   },
+   {
+    "t": "Universally compatible"
+   },
+   {
+    "t": "GaN technology"
+   },
+   {
+    "t": "Premium metallic finish"
+   },
+   {
+    "t": "Dual region compatible"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p447-0.webp",
+    "w": 173,
+    "h": 243,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p447-1.webp",
+    "w": 190,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/gan-charger-30w/"
+ },
+ {
+  "id": 446,
+  "slug": "noise-master-buds-max",
+  "name": "Noise Master Buds Max",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 11999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Sound by Bose"
+   },
+   {
+    "t": "Up to 60 hrs playtime"
+   },
+   {
+    "t": "LHDC support"
+   },
+   {
+    "t": "Adaptive ANC"
+   },
+   {
+    "t": "Spatial audio"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p446-0.webp",
+    "w": 190,
+    "h": 283,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p446-1.webp",
+    "w": 260,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-master-buds-max/"
+ },
+ {
+  "id": 445,
+  "slug": "airwave-max-6",
+  "name": "Airwave Max 6",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "LHDC support"
+   },
+   {
+    "t": "Up to 120 hrs playtime"
+   },
+   {
+    "t": "Spatial audio"
+   },
+   {
+    "t": "Adaptive ANC (up to 45db)"
+   },
+   {
+    "t": "Google Fast Pair"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p445-0.webp",
+    "w": 180,
+    "h": 255,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p445-1.webp",
+    "w": 201,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/airwave-max-6/"
+ },
+ {
+  "id": 444,
+  "slug": "airwave-max-5",
+  "name": "Airwave Max 5",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Adaptive hybrid ANC"
+   },
+   {
+    "t": "Up to 80 hrs playtime"
+   },
+   {
+    "t": "Premium finish"
+   },
+   {
+    "t": "High-fidelity acoustics"
+   },
+   {
+    "t": "40mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p444-0.webp",
+    "w": 192,
+    "h": 269,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p444-1.webp",
+    "w": 183,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/airwave-max-5/"
+ },
+ {
+  "id": 435,
+  "slug": "airwave-max-4",
+  "name": "Airwave Max 4",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 70 hrs playtime"
+   },
+   {
+    "t": "Dual device Pairing"
+   },
+   {
+    "t": "40mm driver"
+   },
+   {
+    "t": "Ultra-Low latency (40ms)"
+   },
+   {
+    "t": "ENC"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p435-0.webp",
+    "w": 171,
+    "h": 265,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p435-1.webp",
+    "w": 198,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/airwave-max-4/"
+ },
+ {
+  "id": 434,
+  "slug": "airwave-max-3",
+  "name": "Airwave Max 3",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 5499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 70 hrs playtime"
+   },
+   {
+    "t": "Dual device Pairing"
+   },
+   {
+    "t": "Foldable design"
+   },
+   {
+    "t": "40mm driver"
+   },
+   {
+    "t": "Low latency (up to 45ms)"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p434-0.webp",
+    "w": 132,
+    "h": 293,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p434-1.webp",
+    "w": 203,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/airwave-max-3/"
+ },
+ {
+  "id": 433,
+  "slug": "headphones-noise-two",
+  "name": "Headphones Noise Two",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Low latency (up to 40ms)"
+   },
+   {
+    "t": "Dual Pairing"
+   },
+   {
+    "t": "4 Play modes"
+   },
+   {
+    "t": "40mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p433-0.webp",
+    "w": 183,
+    "h": 259,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p433-1.webp",
+    "w": 205,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/headphones-noise-two/"
+ },
+ {
+  "id": 425,
+  "slug": "airwave-max-xr",
+  "name": "Airwave Max XR",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 120 hrs playtime"
+   },
+   {
+    "t": "ANC (up to 22db)"
+   },
+   {
+    "t": "Spatial audio"
+   },
+   {
+    "t": "40mm driver"
+   },
+   {
+    "t": "Low latency (up to 85ms)"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p425-0.webp",
+    "w": 203,
+    "h": 254,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p425-1.webp",
+    "w": 204,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/airwave-max-xr/"
+ },
+ {
+  "id": 424,
+  "slug": "neckband-airwave-pro",
+  "name": "Neckband Airwave Pro",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "NeckBands",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 60 hrs playtime"
+   },
+   {
+    "t": "Magnetic on/off"
+   },
+   {
+    "t": "3-mic with mic"
+   },
+   {
+    "t": "ANC (up to 32db)"
+   },
+   {
+    "t": "13mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p424-0.webp",
+    "w": 218,
+    "h": 235,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p424-1.webp",
+    "w": 227,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/neckband-airwave-pro/"
+ },
+ {
+  "id": 423,
+  "slug": "neckband-airwave",
+  "name": "Neckband Airwave",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "NeckBands",
+  "tag": "",
+  "price": 2499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "3 EQ modes"
+   },
+   {
+    "t": "Low latency (up to 50ms)"
+   },
+   {
+    "t": "ENC for calling"
+   },
+   {
+    "t": "10mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p423-0.webp",
+    "w": 198,
+    "h": 256,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p423-1.webp",
+    "w": 205,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/neckband-airwave/"
+ },
+ {
+  "id": 416,
+  "slug": "noise-crest",
+  "name": "Noise Crest",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "NeckBands",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Glitter finish with metallic shine"
+   },
+   {
+    "t": "10mm driver"
+   },
+   {
+    "t": "Dual device pairing"
+   },
+   {
+    "t": "Instacharge™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p416-0.webp",
+    "w": 214,
+    "h": 310,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p416-1.webp",
+    "w": 227,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-crest/"
+ },
+ {
+  "id": 415,
+  "slug": "noise-connect-3",
+  "name": "Noise Connect 3",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 40 hrs playtime"
+   },
+   {
+    "t": "Light weight design"
+   },
+   {
+    "t": "Bluetooth 5.4"
+   },
+   {
+    "t": "10mm driver"
+   },
+   {
+    "t": "Quad mic with ENC"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p415-0.webp",
+    "w": 210,
+    "h": 179,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p415-1.webp",
+    "w": 247,
+    "h": 428,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-connect-3/"
+ },
+ {
+  "id": 414,
+  "slug": "noise-go-buds",
+  "name": "Noise Go Buds",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 40 hrs playtime"
+   },
+   {
+    "t": "Light weight design"
+   },
+   {
+    "t": "Low latency"
+   },
+   {
+    "t": "13mm driver"
+   },
+   {
+    "t": "Quad mic with ENC"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p414-0.webp",
+    "w": 179,
+    "h": 222,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p414-1.webp",
+    "w": 183,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-go-buds/"
+ },
+ {
+  "id": 406,
+  "slug": "buds-apex",
+  "name": "Buds Apex",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Dual colour tones"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Dual device pairing"
+   },
+   {
+    "t": "Hyper Sync™ tech"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p406-0.webp",
+    "w": 203,
+    "h": 238,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p406-1.webp",
+    "w": 183,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-apex/"
+ },
+ {
+  "id": 405,
+  "slug": "buds-n2-pro",
+  "name": "Buds N2 Pro",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 70 hrs playtime"
+   },
+   {
+    "t": "Google fast pair"
+   },
+   {
+    "t": "ANC up to 30db"
+   },
+   {
+    "t": "Instacharge™"
+   },
+   {
+    "t": "BT 6.0"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p405-0.webp",
+    "w": 211,
+    "h": 217,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p405-1.webp",
+    "w": 183,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-n2-pro/"
+ },
+ {
+  "id": 404,
+  "slug": "buds-x2",
+  "name": "Buds X2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 140 hrs playtime"
+   },
+   {
+    "t": "Rubberised case finish"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Dual device pairing"
+   },
+   {
+    "t": "ANC (up to 32db)"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p404-0.webp",
+    "w": 185,
+    "h": 230,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p404-1.webp",
+    "w": 184,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-x2/"
+ },
+ {
+  "id": 402,
+  "slug": "noise-view-buds",
+  "name": "Noise View Buds",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.75 HD display"
+   },
+   {
+    "t": "ANC up to 32db"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "In-built EQ modes"
+   },
+   {
+    "t": "In-built storage for songs"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p402-0.webp",
+    "w": 172,
+    "h": 233,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p402-1.webp",
+    "w": 203,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-view-buds/"
+ },
+ {
+  "id": 392,
+  "slug": "buds-air-clips-2",
+  "name": "Buds Air Clips 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Airwave™ technology"
+   },
+   {
+    "t": "Open beam design GEN 2"
+   },
+   {
+    "t": "Up to 40hr playtime"
+   },
+   {
+    "t": "Dual device pairing"
+   },
+   {
+    "t": "Low latency"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p392-0.webp",
+    "w": 185,
+    "h": 229,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p392-1.webp",
+    "w": 201,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-air-clips-2/"
+ },
+ {
+  "id": 390,
+  "slug": "noise-buds-marine",
+  "name": "Noise Buds Marine",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Alloy case with chain"
+   },
+   {
+    "t": "ANC up to 32db"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Low latency"
+   },
+   {
+    "t": "13mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p390-0.webp",
+    "w": 168,
+    "h": 246,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p390-1.webp",
+    "w": 235,
+    "h": 330,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-buds-marine/"
+ },
+ {
+  "id": 389,
+  "slug": "buds-vs404",
+  "name": "Buds VS404",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "AAC support"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Instacharge™"
+   },
+   {
+    "t": "Built-in 3EQ modes"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p389-0.webp",
+    "w": 206,
+    "h": 312,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p389-1.webp",
+    "w": 183,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs404/"
+ },
+ {
+  "id": 388,
+  "slug": "buds-evoke",
+  "name": "Buds Evoke",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 40 hrs playtime"
+   },
+   {
+    "t": "Leatherite finish"
+   },
+   {
+    "t": "Low latency (up to 55ms)"
+   },
+   {
+    "t": "Hyper sync™ tech"
+   },
+   {
+    "t": "11mm titanium driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p388-0.webp",
+    "w": 179,
+    "h": 269,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p388-1.webp",
+    "w": 203,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-evoke/"
+ },
+ {
+  "id": 379,
+  "slug": "buds-vs102-pro",
+  "name": "Buds VS102 Pro",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 70 hrs playtime"
+   },
+   {
+    "t": "ANC (up to 25db)"
+   },
+   {
+    "t": "Transparency mode"
+   },
+   {
+    "t": "11mm driver"
+   },
+   {
+    "t": "Quad mic with ENC"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p379-0.webp",
+    "w": 176,
+    "h": 244,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p379-1.webp",
+    "w": 197,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs102-pro/"
+ },
+ {
+  "id": 378,
+  "slug": "buds-vs102-neo",
+  "name": "Buds VS102 Neo",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 40 hrs playtime"
+   },
+   {
+    "t": "Compact design"
+   },
+   {
+    "t": "Hyper Sync™ tech"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Instacharge™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p378-0.webp",
+    "w": 179,
+    "h": 272,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p378-1.webp",
+    "w": 209,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs102-neo/"
+ },
+ {
+  "id": 377,
+  "slug": "buds-vs102-plus",
+  "name": "Buds VS102 Plus",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 70 hrs playtime"
+   },
+   {
+    "t": "Instacharge™"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "11mm driver"
+   },
+   {
+    "t": "IPX5 water resistant"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p377-0.webp",
+    "w": 195,
+    "h": 219,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p377-1.webp",
+    "w": 211,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs102-plus/"
+ },
+ {
+  "id": 376,
+  "slug": "pop-buds",
+  "name": "Pop Buds",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Dual color tones"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Instacharge™"
+   },
+   {
+    "t": "Hyper Sync™ tech"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p376-0.webp",
+    "w": 191,
+    "h": 192,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p376-1.webp",
+    "w": 183,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/pop-buds/"
+ },
+ {
+  "id": 367,
+  "slug": "buds-e1",
+  "name": "Buds E1",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 35 hrs playtime"
+   },
+   {
+    "t": "Matte surface texture"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "13 hrs on a single charge"
+   },
+   {
+    "t": "10mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p367-0.webp",
+    "w": 218,
+    "h": 228,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p367-1.webp",
+    "w": 200,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-e1/"
+ },
+ {
+  "id": 364,
+  "slug": "buds-vs601",
+  "name": "Buds VS601",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Transparent case lid"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "10mm driver"
+   },
+   {
+    "t": "IPX5 water resistent"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p364-0.webp",
+    "w": 191,
+    "h": 157,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p364-1.webp",
+    "w": 183,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs601/"
+ },
+ {
+  "id": 363,
+  "slug": "buds-mvp-102",
+  "name": "Buds MVP 102",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 60 hrs playtime"
+   },
+   {
+    "t": "Breathing LED lights"
+   },
+   {
+    "t": "Dual device pairing"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Ultra-low latency"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p363-0.webp",
+    "w": 185,
+    "h": 243,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p363-1.webp",
+    "w": 183,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-mvp-102/"
+ },
+ {
+  "id": 362,
+  "slug": "buds-verve-2",
+  "name": "Buds Verve 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Chrome finish"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Ultra-low latency"
+   },
+   {
+    "t": "13mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p362-0.webp",
+    "w": 201,
+    "h": 240,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p362-1.webp",
+    "w": 182,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-verve-2/"
+ },
+ {
+  "id": 361,
+  "slug": "buds-n1-pro",
+  "name": "Buds N1 Pro",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "ANC ( up to 32db)"
+   },
+   {
+    "t": "Up to 60 hrs playtime"
+   },
+   {
+    "t": "Low-Latency (up to 40ms)"
+   },
+   {
+    "t": "Metallic finish"
+   },
+   {
+    "t": "Quad mic with ENC"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p361-0.webp",
+    "w": 194,
+    "h": 302,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p361-1.webp",
+    "w": 199,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-n1-pro/"
+ },
+ {
+  "id": 352,
+  "slug": "air-buds-pro-4",
+  "name": "Air Buds Pro 4",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 5499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Hybrid ANC"
+   },
+   {
+    "t": "Spatial Audio"
+   },
+   {
+    "t": "Dual device pairing"
+   },
+   {
+    "t": "Google fast pairing"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p352-0.webp",
+    "w": 188,
+    "h": 285,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p352-1.webp",
+    "w": 183,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/air-buds-pro-4/"
+ },
+ {
+  "id": 351,
+  "slug": "noise-air-clips",
+  "name": "Noise Air Clips",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Metallic finish"
+   },
+   {
+    "t": "Airwave™ technology"
+   },
+   {
+    "t": "Up to 40 hrs playtime"
+   },
+   {
+    "t": "Secure fit"
+   },
+   {
+    "t": "Dual device pairing"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p351-0.webp",
+    "w": 205,
+    "h": 241,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p351-1.webp",
+    "w": 183,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-air-clips/"
+ },
+ {
+  "id": 349,
+  "slug": "buds-vs201-v3",
+  "name": "Buds VS201 V3",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 60 hrs playtime"
+   },
+   {
+    "t": "Smart touch controls"
+   },
+   {
+    "t": "Dual equalizer"
+   },
+   {
+    "t": "Type C charging"
+   },
+   {
+    "t": "IPX5 water resistant"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p349-0.webp",
+    "w": 188,
+    "h": 206,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p349-1.webp",
+    "w": 185,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs201-v3/"
+ },
+ {
+  "id": 348,
+  "slug": "buds-vs401",
+  "name": "Buds VS401",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 3499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Hyper Sync™ tech"
+   },
+   {
+    "t": "Low latency (up to 50ms)"
+   },
+   {
+    "t": "Instacharge™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p348-0.webp",
+    "w": 203,
+    "h": 233,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p348-1.webp",
+    "w": 205,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs401/"
+ },
+ {
+  "id": 339,
+  "slug": "buds-vs106",
+  "name": "Buds VS106",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 50 hrs playtime"
+   },
+   {
+    "t": "Low latency (up to 40ms)"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "3 EQ modes"
+   },
+   {
+    "t": "Instacharge™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p339-0.webp",
+    "w": 170,
+    "h": 245,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p339-1.webp",
+    "w": 205,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs106/"
+ },
+ {
+  "id": 338,
+  "slug": "noise-pure-pods",
+  "name": "Noise Pure Pods",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 80 hrs playtime"
+   },
+   {
+    "t": "Airwave™ technology"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "16mm driver"
+   },
+   {
+    "t": "With detachable pure band"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p338-0.webp",
+    "w": 200,
+    "h": 248,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p338-1.webp",
+    "w": 207,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-pure-pods/"
+ },
+ {
+  "id": 337,
+  "slug": "noise-aura-buds",
+  "name": "Noise Aura Buds",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 60 hrs playtime"
+   },
+   {
+    "t": "Dual device Pairing"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "12mm driver"
+   },
+   {
+    "t": "Low latency (up to 50ms)"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p337-0.webp",
+    "w": 192,
+    "h": 235,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p337-1.webp",
+    "w": 281,
+    "h": 382,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-aura-buds/"
+ },
+ {
+  "id": 330,
+  "slug": "buds-vs104-max",
+  "name": "Buds VS104 Max",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 45 hrs playtime"
+   },
+   {
+    "t": "ANC (up to 25db)"
+   },
+   {
+    "t": "Transparency mode"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "13mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p330-0.webp",
+    "w": 197,
+    "h": 257,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p330-1.webp",
+    "w": 213,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vs104-max/"
+ },
+ {
+  "id": 329,
+  "slug": "buds-r1",
+  "name": "Buds R1",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 2999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 40 hrs playtime"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Low latency (up to 40ms)"
+   },
+   {
+    "t": "Hyper Sync™ tech"
+   },
+   {
+    "t": "11mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p329-0.webp",
+    "w": 193,
+    "h": 262,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p329-1.webp",
+    "w": 205,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-r1/"
+ },
+ {
+  "id": 328,
+  "slug": "buds-vector",
+  "name": "Buds Vector",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 4499,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 40 hrs playtime"
+   },
+   {
+    "t": "Hi-Res Audio"
+   },
+   {
+    "t": "LDAC"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "11mm driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p328-0.webp",
+    "w": 177,
+    "h": 280,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p328-1.webp",
+    "w": 183,
+    "h": 332,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/buds-vector/"
+ },
+ {
+  "id": 321,
+  "slug": "noise-alt-buds",
+  "name": "Noise ALT Buds",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 2299,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 45 hrs playtime"
+   },
+   {
+    "t": "Up to 35db ANC"
+   },
+   {
+    "t": "AI Powered"
+   },
+   {
+    "t": "Spatial Audio"
+   },
+   {
+    "t": "Noise Audio app"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p321-0.webp",
+    "w": 189,
+    "h": 239,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p321-1.webp",
+    "w": 281,
+    "h": 382,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-alt-buds/"
+ },
+ {
+  "id": 320,
+  "slug": "noise-alt-buds-s",
+  "name": "Noise ALT Buds (S)",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 1899,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Up to 45 hrs playtime"
+   },
+   {
+    "t": "Quad mic with ENC"
+   },
+   {
+    "t": "Dual device pairing"
+   },
+   {
+    "t": "Spatial Audio"
+   },
+   {
+    "t": "Instacharge™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p320-0.webp",
+    "w": 188,
+    "h": 238,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p320-1.webp",
+    "w": 235,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-alt-buds-s/"
+ },
+ {
+  "id": 319,
+  "slug": "noise-alt-buds-open",
+  "name": "Noise ALT Buds Open",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Hi-Res Audio with LHDC"
+   },
+   {
+    "t": "AI Powered"
+   },
+   {
+    "t": "Real-Time Dynamic EQ"
+   },
+   {
+    "t": "Up to 35 hrs playtime"
+   },
+   {
+    "t": "Dual device pairing"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p319-0.webp",
+    "w": 219,
+    "h": 132,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p319-1.webp",
+    "w": 250,
+    "h": 331,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-alt-buds-open/"
+ },
+ {
+  "id": 312,
+  "slug": "noise-alt-clip",
+  "name": "Noise ALT Clip",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Hi-Res Audio with LHDC"
+   },
+   {
+    "t": "AI Powered"
+   },
+   {
+    "t": "4-mic clear calls"
+   },
+   {
+    "t": "Dual magnetic drivers"
+   },
+   {
+    "t": "Dual device pairing"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p312-0.webp",
+    "w": 216,
+    "h": 259,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p312-1.webp",
+    "w": 277,
+    "h": 383,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-alt-clip/"
+ },
+ {
+  "id": 311,
+  "slug": "noise-twist-2-mesh",
+  "name": "Noise Twist 2 Mesh",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.45 AMOLED display"
+   },
+   {
+    "t": "850 nits brightness"
+   },
+   {
+    "t": "AI Search"
+   },
+   {
+    "t": "100+ Sports modes"
+   },
+   {
+    "t": "Stainless steel strap"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p311-0.webp",
+    "w": 289,
+    "h": 321,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p311-1.webp",
+    "w": 297,
+    "h": 438,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-twist-2-mesh/"
+ },
+ {
+  "id": 308,
+  "slug": "noise-rep",
+  "name": "Noise REP",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "Fitness tracker",
+  "price": 10999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Subscription free"
+   },
+   {
+    "t": "40+ Bio-markers"
+   },
+   {
+    "t": "Recovery insights"
+   },
+   {
+    "t": "Effort monitoring"
+   },
+   {
+    "t": "10 Days battery"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p308-0.webp",
+    "w": 369,
+    "h": 560,
+    "opaque": true,
+    "dark": true
+   },
+   {
+    "f": "p308-1.webp",
+    "w": 373,
+    "h": 513,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-rep/"
+ },
+ {
+  "id": 307,
+  "slug": "noise-alt-watch-1",
+  "name": "Noise ALT Watch 1",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.32″ AMOLED display"
+   },
+   {
+    "t": "1000 NITS brightness"
+   },
+   {
+    "t": "Built-in GPS"
+   },
+   {
+    "t": "Powered by AI"
+   },
+   {
+    "t": "Functional crown"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p307-0.webp",
+    "w": 284,
+    "h": 323,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p307-1.webp",
+    "w": 300,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-alt-watch-1/"
+ },
+ {
+  "id": 306,
+  "slug": "color-fit-pro-6r",
+  "name": "Color Fit Pro 6R",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 8999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.46″ AMOLED display"
+   },
+   {
+    "t": "Stainless steel round dial"
+   },
+   {
+    "t": "AI Pro™ intelligence"
+   },
+   {
+    "t": "AI watch faces"
+   },
+   {
+    "t": "Super notifications"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p306-0.webp",
+    "w": 251,
+    "h": 304,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p306-1.webp",
+    "w": 260,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-6r/"
+ },
+ {
+  "id": 305,
+  "slug": "color-fit-pro-6-max-elite",
+  "name": "Color Fit Pro 6 Max Elite",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 10999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.96″ AMOLED display"
+   },
+   {
+    "t": "Titanium body"
+   },
+   {
+    "t": "Built in GPS"
+   },
+   {
+    "t": "9-axis motion sensor"
+   },
+   {
+    "t": "EN1 processor"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p305-0.webp",
+    "w": 273,
+    "h": 344,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p305-1.webp",
+    "w": 330,
+    "h": 443,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-6-max-elite/"
+ },
+ {
+  "id": 296,
+  "slug": "color-fit-pro-6-max",
+  "name": "Color Fit Pro 6 Max",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 9999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.96″ AMOLED display"
+   },
+   {
+    "t": "AI watch faces"
+   },
+   {
+    "t": "Built in GPS"
+   },
+   {
+    "t": "9-axis motion sensor"
+   },
+   {
+    "t": "EN1 processor"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p296-0.webp",
+    "w": 277,
+    "h": 309,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p296-1.webp",
+    "w": 375,
+    "h": 509,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-6-max/"
+ },
+ {
+  "id": 295,
+  "slug": "color-fit-pro-6-elite",
+  "name": "Color Fit Pro 6 Elite",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 9999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ AMOLED display"
+   },
+   {
+    "t": "AI companion"
+   },
+   {
+    "t": "AI watch faces"
+   },
+   {
+    "t": "EN1 processor"
+   },
+   {
+    "t": "Mesh metal strap"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p295-0.webp",
+    "w": 287,
+    "h": 313,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p295-1.webp",
+    "w": 382,
+    "h": 507,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-6-elite/"
+ },
+ {
+  "id": 294,
+  "slug": "color-fit-pro-6",
+  "name": "Color Fit Pro 6",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 8999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ AMOLED display"
+   },
+   {
+    "t": "AI companion"
+   },
+   {
+    "t": "AI watch faces"
+   },
+   {
+    "t": "EN1 processor"
+   },
+   {
+    "t": "Emergency SOS"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p294-0.webp",
+    "w": 280,
+    "h": 302,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p294-1.webp",
+    "w": 330,
+    "h": 443,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-6/"
+ },
+ {
+  "id": 286,
+  "slug": "color-fit-pro-5-max-elite",
+  "name": "Color Fit Pro 5 Max Elite",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 10999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.96″ AMOLED display"
+   },
+   {
+    "t": "Limited edition metal strap"
+   },
+   {
+    "t": "Detailed workout analysis"
+   },
+   {
+    "t": "DIY & dynamic watch faces"
+   },
+   {
+    "t": "SOS feature"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p286-0.webp",
+    "w": 271,
+    "h": 300,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p286-1.webp",
+    "w": 329,
+    "h": 443,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-5-max-elite/"
+ },
+ {
+  "id": 285,
+  "slug": "color-fit-pro-5-max",
+  "name": "Color Fit Pro 5 Max",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 9999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.96″ AMOLED display"
+   },
+   {
+    "t": "Quick Health report"
+   },
+   {
+    "t": "Detailed workout analysis"
+   },
+   {
+    "t": "SOS feature"
+   },
+   {
+    "t": "DIY watch faces"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p285-0.webp",
+    "w": 318,
+    "h": 345,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p285-1.webp",
+    "w": 274,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-5-max/"
+ },
+ {
+  "id": 280,
+  "slug": "color-fit-pro-5-elite",
+  "name": "Color Fit Pro 5 Elite",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 9999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ AMOLED display"
+   },
+   {
+    "t": "Limited edition mesh metal strap"
+   },
+   {
+    "t": "Noise Health Suit™"
+   },
+   {
+    "t": "SOS feature"
+   },
+   {
+    "t": "DIY watch faces"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p280-0.webp",
+    "w": 297,
+    "h": 332,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p280-1.webp",
+    "w": 316,
+    "h": 443,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-5-elite/"
+ },
+ {
+  "id": 278,
+  "slug": "color-fit-pro-5",
+  "name": "Color Fit Pro 5",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 8999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ AMOLED display"
+   },
+   {
+    "t": "Metallic build"
+   },
+   {
+    "t": "Functional crown"
+   },
+   {
+    "t": "DIY watch faces"
+   },
+   {
+    "t": "SOS feature"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p278-0.webp",
+    "w": 289,
+    "h": 309,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p278-1.webp",
+    "w": 293,
+    "h": 443,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pro-5/"
+ },
+ {
+  "id": 273,
+  "slug": "color-fit-victor-2",
+  "name": "Color Fit Victor 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 7999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.96″ AMOLED display"
+   },
+   {
+    "t": "Metallic dial"
+   },
+   {
+    "t": "100+ Watch faces"
+   },
+   {
+    "t": "IP68 rated"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p273-0.webp",
+    "w": 262,
+    "h": 316,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p273-1.webp",
+    "w": 245,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-victor-2/"
+ },
+ {
+  "id": 272,
+  "slug": "noise-fit-endearvour-pro",
+  "name": "Noise Fit Endeavour Pro",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 10999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.5″ AMOLED display"
+   },
+   {
+    "t": "Titanium alloy bezel"
+   },
+   {
+    "t": "Dual-band GPS"
+   },
+   {
+    "t": "Up to 28 days battery life"
+   },
+   {
+    "t": "Strava & Apple health integration"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p272-0.webp",
+    "w": 340,
+    "h": 361,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p272-1.webp",
+    "w": 341,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-endearvour-pro/"
+ },
+ {
+  "id": 267,
+  "slug": "noise-fit-endearvour-2",
+  "name": "Noise Fit Endeavour 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 7999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.46″ AMOLED display"
+   },
+   {
+    "t": "5 Satellite system GPS"
+   },
+   {
+    "t": "Scratch resistant build"
+   },
+   {
+    "t": "AI companion"
+   },
+   {
+    "t": "Strava integration"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p267-0.webp",
+    "w": 303,
+    "h": 345,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p267-1.webp",
+    "w": 315,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-endearvour-2/"
+ },
+ {
+  "id": 266,
+  "slug": "color-fit-pulse-4",
+  "name": "Color Fit Pulse 4",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ HD display"
+   },
+   {
+    "t": "Always On display"
+   },
+   {
+    "t": "BT calling"
+   },
+   {
+    "t": "Noise Health Suit™"
+   },
+   {
+    "t": "100+ Watch faces"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p266-0.webp",
+    "w": 274,
+    "h": 297,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p266-1.webp",
+    "w": 244,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pulse-4/"
+ },
+ {
+  "id": 265,
+  "slug": "color-fit-pulse-hyper",
+  "name": "Color Fit Pulse Hyper",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ HD display"
+   },
+   {
+    "t": "BT calling"
+   },
+   {
+    "t": "AI Watch faces"
+   },
+   {
+    "t": "100+ Sports modes"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p265-0.webp",
+    "w": 271,
+    "h": 315,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p265-1.webp",
+    "w": 382,
+    "h": 507,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pulse-hyper/"
+ },
+ {
+  "id": 258,
+  "slug": "noise-fit-crew",
+  "name": "Noise Fit Crew",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.38″ HD display"
+   },
+   {
+    "t": "Metallic finish"
+   },
+   {
+    "t": "BT calling with Tru Sync™"
+   },
+   {
+    "t": "100+ Watch faces"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p258-0.webp",
+    "w": 256,
+    "h": 295,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p258-1.webp",
+    "w": 379,
+    "h": 509,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-crew/"
+ },
+ {
+  "id": 256,
+  "slug": "noise-fit-twist-2-mesh",
+  "name": "Noise Fit Vortex Plus",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.46″ AMOLED display"
+   },
+   {
+    "t": "Mood based watch faces"
+   },
+   {
+    "t": "Up to 7-day battery"
+   },
+   {
+    "t": "BT calling with Tru Sync™"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p256-0.webp",
+    "w": 270,
+    "h": 306,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p256-1.webp",
+    "w": 320,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-twist-2-mesh/"
+ },
+ {
+  "id": 249,
+  "slug": "noise-fit-twist-2",
+  "name": "Noise Fit Twist 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.43″ AMOLED display"
+   },
+   {
+    "t": "AI create & AI search"
+   },
+   {
+    "t": "Stainless steel back"
+   },
+   {
+    "t": "BT calling"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p249-0.webp",
+    "w": 279,
+    "h": 309,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p249-1.webp",
+    "w": 245,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-twist-2/"
+ },
+ {
+  "id": 248,
+  "slug": "noise-fit-halo-plus",
+  "name": "Noise Fit Halo Plus",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 8999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.46″ AMOLED display"
+   },
+   {
+    "t": "Metallic build"
+   },
+   {
+    "t": "BT calling"
+   },
+   {
+    "t": "100+ Watch faces"
+   },
+   {
+    "t": "100 Sports modes"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p248-0.webp",
+    "w": 259,
+    "h": 336,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p248-1.webp",
+    "w": 245,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-halo-plus/"
+ },
+ {
+  "id": 247,
+  "slug": "noise-fit-halo-2",
+  "name": "Noise Fit Halo 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.43″ AMOLED display"
+   },
+   {
+    "t": "Rotating bezel for navigation"
+   },
+   {
+    "t": "Customizable transition effect"
+   },
+   {
+    "t": "Calendar and calculator"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p247-0.webp",
+    "w": 291,
+    "h": 318,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p247-1.webp",
+    "w": 377,
+    "h": 507,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-halo-2/"
+ },
+ {
+  "id": 240,
+  "slug": "noise-fit-halo",
+  "name": "Noise Fit Halo",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 7999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.43″ AMOLED display"
+   },
+   {
+    "t": "Metallic build"
+   },
+   {
+    "t": "Noise Health Suit™"
+   },
+   {
+    "t": "Gesture control"
+   },
+   {
+    "t": "Always On display"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p240-0.webp",
+    "w": 285,
+    "h": 341,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p240-1.webp",
+    "w": 244,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-halo/"
+ },
+ {
+  "id": 237,
+  "slug": "noise-fit-halo-2-mod",
+  "name": "Noise Fit Halo 2 Mod",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.46″ AMOLED display"
+   },
+   {
+    "t": "Smart Island"
+   },
+   {
+    "t": "Functional crown"
+   },
+   {
+    "t": "Custom watch faces"
+   },
+   {
+    "t": "2 Bezel options"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p237-0.webp",
+    "w": 274,
+    "h": 299,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p237-1.webp",
+    "w": 285,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-halo-2-mod/"
+ },
+ {
+  "id": 233,
+  "slug": "noise-fit-diva-araya-ceramic",
+  "name": "Noise Fit Diva Araya Ceramic",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 9999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.1 Vivid AMOLED display"
+   },
+   {
+    "t": "Precision-polished metal finish"
+   },
+   {
+    "t": "Advanced female cycle tracker with phase wise guidance"
+   },
+   {
+    "t": "SOS with live location"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p233-0.webp",
+    "w": 234,
+    "h": 305,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p233-1.webp",
+    "w": 325,
+    "h": 456,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-diva-araya-ceramic/"
+ },
+ {
+  "id": 230,
+  "slug": "noise-fit-diva-araya",
+  "name": "Noise Fit Diva Araya",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 7999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.1 Vivid AMOLED display"
+   },
+   {
+    "t": "60 Precision-set stones"
+   },
+   {
+    "t": "Advanced female cycle tracker with phase wise guidance"
+   },
+   {
+    "t": "SOS with live location"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p230-0.webp",
+    "w": 234,
+    "h": 304,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p230-1.webp",
+    "w": 374,
+    "h": 491,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-diva-araya/"
+ },
+ {
+  "id": 227,
+  "slug": "noise-fit-diva-2",
+  "name": "Noise Fit Diva 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "36mm AMOLED display"
+   },
+   {
+    "t": "Classic metal build"
+   },
+   {
+    "t": "Advanced female cycle tracker"
+   },
+   {
+    "t": "Noise’s sleekest women’s smartwatch"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p227-0.webp",
+    "w": 263,
+    "h": 308,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p227-1.webp",
+    "w": 269,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-diva-2/"
+ },
+ {
+  "id": 224,
+  "slug": "noise-fit-diva",
+  "name": "Noise Fit Diva",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.1 AMOLED display"
+   },
+   {
+    "t": "Metallic body"
+   },
+   {
+    "t": "BT calling"
+   },
+   {
+    "t": "Diamond cut dial"
+   },
+   {
+    "t": "Female cycle tracker"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p224-0.webp",
+    "w": 298,
+    "h": 321,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p224-1.webp",
+    "w": 380,
+    "h": 511,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-diva/"
+ },
+ {
+  "id": 221,
+  "slug": "color-fit-pulse-2-pro",
+  "name": "Color Fit Pulse 2 Pro",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.8 HD display"
+   },
+   {
+    "t": "Metallic body"
+   },
+   {
+    "t": "BT calling"
+   },
+   {
+    "t": "100+ Watch faces"
+   },
+   {
+    "t": "AI voice assistance"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p221-0.webp",
+    "w": 275,
+    "h": 292,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p221-1.webp",
+    "w": 280,
+    "h": 443,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/color-fit-pulse-2-pro/"
+ },
+ {
+  "id": 218,
+  "slug": "noise-fit-twist-hyper",
+  "name": "Noise Fit Twist Hyper",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.38 Bright display"
+   },
+   {
+    "t": "Functional crown"
+   },
+   {
+    "t": "Up to 14 days battery"
+   },
+   {
+    "t": "100+ Watch faces"
+   },
+   {
+    "t": "Multiple Sports Modes"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p218-0.webp",
+    "w": 273,
+    "h": 295,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p218-1.webp",
+    "w": 290,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-twist-hyper/"
+ },
+ {
+  "id": 215,
+  "slug": "noise-explorer-2",
+  "name": "Noise Explorer 2",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 7999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Real time location monitoring"
+   },
+   {
+    "t": "Two-way HD video & video calling"
+   },
+   {
+    "t": "Safe zone alerts via Geofencing"
+   },
+   {
+    "t": "900mAh Battery life"
+   },
+   {
+    "t": "IP68 water resistant"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p215-0.webp",
+    "w": 271,
+    "h": 292,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p215-1.webp",
+    "w": 322,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-explorer-2/"
+ },
+ {
+  "id": 212,
+  "slug": "noise-champ-3",
+  "name": "Noise Champ 3",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 3999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Health Tracking"
+   },
+   {
+    "t": "Smart Scheduler"
+   },
+   {
+    "t": "Build in learning Hub"
+   },
+   {
+    "t": "Internal gamification"
+   },
+   {
+    "t": "Parental Control via App"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p212-0.webp",
+    "w": 291,
+    "h": 297,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p212-1.webp",
+    "w": 257,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-champ-3/"
+ },
+ {
+  "id": 209,
+  "slug": "noise-fit-mettle",
+  "name": "Noise Fit Mettle",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 7999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.4″ HD Display"
+   },
+   {
+    "t": "Metallic Build"
+   },
+   {
+    "t": "BT Calling"
+   },
+   {
+    "t": "100+ Watch Faces"
+   },
+   {
+    "t": "100+ Sports Modes"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p209-0.webp",
+    "w": 273,
+    "h": 305,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p209-1.webp",
+    "w": 244,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-mettle/"
+ },
+ {
+  "id": 206,
+  "slug": "noise-fit-twist-go-elite",
+  "name": "Noise Fit Twist Go Elite",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 8999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.39″ HD Display"
+   },
+   {
+    "t": "Premium Metal Strap"
+   },
+   {
+    "t": "Sleek Metallic Dial"
+   },
+   {
+    "t": "BT Calling"
+   },
+   {
+    "t": "100+ Watch Faces"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p206-0.webp",
+    "w": 286,
+    "h": 348,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p206-1.webp",
+    "w": 303,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-twist-go-elite/"
+ },
+ {
+  "id": 203,
+  "slug": "noise-fit-twist-go-mesh",
+  "name": "Noise Fit Twist Go Mesh",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.39″ HD Display"
+   },
+   {
+    "t": "Premium Mesh Metal Strap"
+   },
+   {
+    "t": "BT Calling"
+   },
+   {
+    "t": "100+ Sports Modes"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p203-0.webp",
+    "w": 265,
+    "h": 313,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p203-1.webp",
+    "w": 325,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-twist-go-mesh/"
+ },
+ {
+  "id": 200,
+  "slug": "noise-fit-twist-go",
+  "name": "Noise Fit Twist Go",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 4999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.39″ HD Display"
+   },
+   {
+    "t": "Sleek Metallic Build Dial"
+   },
+   {
+    "t": "BT Calling"
+   },
+   {
+    "t": "100+ Sports Modes"
+   },
+   {
+    "t": "100+ Watch Faces"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p200-0.webp",
+    "w": 279,
+    "h": 304,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p200-1.webp",
+    "w": 257,
+    "h": 441,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/noise-fit-twist-go/"
+ },
+ {
+  "id": 199,
+  "slug": "pulse-2-pro-elite-2",
+  "name": "Pulse 2 Pro Elite",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.8″ HD Display"
+   },
+   {
+    "t": "Metallic Body"
+   },
+   {
+    "t": "Premium Metal Strap"
+   },
+   {
+    "t": "100+ Watch Faces"
+   },
+   {
+    "t": "AI Voice Assistance"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p199-0.webp",
+    "w": 256,
+    "h": 314,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p199-1.webp",
+    "w": 351,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/pulse-2-pro-elite-2/"
+ },
+ {
+  "id": 193,
+  "slug": "pulse-2-pro-elite",
+  "name": "Pulse 2 Max",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ HD Display"
+   },
+   {
+    "t": "BT Calling with Tru Sync™"
+   },
+   {
+    "t": "100+ Sports Mode"
+   },
+   {
+    "t": "150+ Watch Faces"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p193-0.webp",
+    "w": 282,
+    "h": 297,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p193-1.webp",
+    "w": 289,
+    "h": 442,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/pulse-2-pro-elite/"
+ },
+ {
+  "id": 190,
+  "slug": "pulse-grand-3",
+  "name": "Pulse Grand 3",
+  "sub": "",
+  "brand": "Noise",
+  "cat": "Smartwatches",
+  "tag": "",
+  "price": 6999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "1.85″ TFT Display"
+   },
+   {
+    "t": "BT Calling"
+   },
+   {
+    "t": "150+ Watch Faces"
+   },
+   {
+    "t": "Multiple Sports Modes"
+   },
+   {
+    "t": "Noise Health Suit™"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p190-0.webp",
+    "w": 282,
+    "h": 351,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p190-1.webp",
+    "w": 352,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/pulse-grand-3/"
+ },
+ {
+  "id": 177,
+  "slug": "powerlit-ultra-240",
+  "name": "Powerlit Ultra 240",
+  "sub": "",
+  "brand": "Ambrane",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 5999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Type-C Laptop Charging",
+    "d": "Charge your type-C laptops while travelling, or in between breaks. Keep your vacations stress free and your work laptops charged!"
+   },
+   {
+    "t": "Built-in Type-C Cable",
+    "d": "No more hunting cables last minute when you’re low on power, just plug in your gadgets via the built-in Type-C cable and enjoy effortless charging, wherever you are."
+   },
+   {
+    "t": "SafeCharge Technology",
+    "d": "Charge your high-maintenance devices without a worry with built-in short circuit and overheating protection."
+   },
+   {
+    "t": "Fast Self Recharge",
+    "d": "With 100W PD input, this power bank recharges fully in as little as 1.5 hours. It’s easy to keep it charged even when you’re on the go!"
+   },
+   {
+    "t": "Digital Display",
+    "d": "Real-time digital display shows battery percentage and charging status for precise power monitoring."
+   },
+   {
+    "t": "Premium Quality",
+    "d": "Crafted with durability in mind, PowerLit Ultra 240 withstands everyday wear and tear, while a metallic finish keeps the look minimalistic"
+   }
+  ],
+  "specs": [],
+  "about": "140W Fast Charging: Enjoy effortless 140W fast laptop charging; No more low battery crisis, power up on vacations or on-the-go! Massive 27000 mAh Battery Capacity: PowerLit Ultra 240 comes with reliable power that lasts throughout your day, and more. Charge laptops, smartphones, and more gadgets without the worry of power running out! Wide Compatibility with Triple Ports: Power up your essential gadgets on the go, PowerLit Ultra 240 comes with three ports – two Type-C and one USB-A, perfect for emergencies!",
+  "img": [
+   {
+    "f": "p177-0.webp",
+    "w": 226,
+    "h": 560,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p177-1.webp",
+    "w": 558,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/powerlit-ultra-240/"
+ },
+ {
+  "id": 170,
+  "slug": "pp-20-pro",
+  "name": "PP-20 Pro",
+  "sub": "",
+  "brand": "Ambrane",
+  "cat": "Adapters & Power Banks",
+  "tag": "",
+  "price": 1899,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Manufactured & Marketed by",
+    "d": "Ambrane India Pvt Ltd | Plot No 508,509,510 Sec 57 Phase IV, HSIIDC, Industrial Estate Kundli Sonipat Haryana – 131028"
+   }
+  ],
+  "specs": [
+   [
+    "Country of Origin",
+    "India"
+   ]
+  ],
+  "about": "This ultra fast charging powerbank, certified for flight use. Whether you’re looking for the best power bank in 20000mah, an iPhone power bank, or a universal charging solution, the PP-20 stands out as the best choice. Making it the ultimate powerbank fast charging option for those on the go. It’s not just a power bank 20000mah, but a versatile gadget compatible with all USB or Type C devices. Its rubberized, secure design, approved by the Bureau of Indian Standards, makes it the most reliable and best power bank t",
+  "img": [
+   {
+    "f": "p170-0.webp",
+    "w": 306,
+    "h": 560,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p170-1.webp",
+    "w": 560,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/pp-20-pro/"
+ },
+ {
+  "id": 156,
+  "slug": "jbl-live-780nc",
+  "name": "JBL Live 780NC",
+  "sub": "",
+  "brand": "JBL",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 14999,
+  "inStock": true,
+  "features": [
+   {
+    "t": "JBL Signature Sound with Hi-Res Audio (wired and wireless)"
+   }
+  ],
+  "specs": [],
+  "about": "JBL Signature Sound delivers greater clarity, detail, and range, bringing your music to life with the richness and precision of true Hi-Res audio. JBL Spatial Sound immerses you in 3D sound from any stereo content. Finetune your sound experience with the JBL Headphones app whether you’re in wireless or wired mode. The six microphones advanced technology of the JBL Live 780NC headphones allows to precisely capture and filter environmental noises. The microphones continuously analyze your surroundings, adjusting in r",
+  "img": [
+   {
+    "f": "p156-0.webp",
+    "w": 414,
+    "h": 481,
+    "opaque": false,
+    "dark": false
+   },
+   {
+    "f": "p156-1.webp",
+    "w": 480,
+    "h": 365,
+    "opaque": false,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/jbl-live-780nc/"
+ },
+ {
+  "id": 63,
+  "slug": "boat-stone-vibe-25w-bluetooth-speaker",
+  "name": "boAt Stone Vibe 25W Bluetooth Speaker",
+  "sub": "",
+  "brand": "boAt",
+  "cat": "Speakers",
+  "tag": "",
+  "price": 1399,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Portable Speaker"
+   },
+   {
+    "t": "Wireless Speakers"
+   },
+   {
+    "t": "Mono Channel"
+   },
+   {
+    "t": "Bluetooth 5.4"
+   },
+   {
+    "t": "66.04 mm Driver"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p63-0.webp",
+    "w": 389,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   },
+   {
+    "f": "p63-1.webp",
+    "w": 419,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-stone-vibe-25w-bluetooth-speaker/"
+ },
+ {
+  "id": 61,
+  "slug": "boat-soundcore-buds",
+  "name": "boAt SoundCore Buds",
+  "sub": "",
+  "brand": "boAt",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 1299,
+  "inStock": true,
+  "features": [],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p61-0.webp",
+    "w": 560,
+    "h": 555,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-soundcore-buds/"
+ },
+ {
+  "id": 53,
+  "slug": "boat-rockerz-trendz-wireless-headphone-black-sabre",
+  "name": "boAt Rockerz Trendz Wireless Headphone (Black Sabre)",
+  "sub": "",
+  "brand": "boAt",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 1299,
+  "inStock": true,
+  "features": [
+   {
+    "t": "Powerful HD Sound – Enjoy crystal-clear audio with deep bass"
+   },
+   {
+    "t": "Long Battery Life – Hours of nonstop listening"
+   },
+   {
+    "t": "Fast Charging Support – Quick top-ups for on-the-go use"
+   },
+   {
+    "t": "Soft Cushioned Ear Cups – Comfortable for long listening sessions"
+   },
+   {
+    "t": "Bluetooth Wireless Connectivity – Stable & seamless pairing"
+   },
+   {
+    "t": "In-built Mic – Clear voice calls"
+   },
+   {
+    "t": "Easy Controls – Manage music & calls effortlessly"
+   },
+   {
+    "t": "Stylish Black Sabre Design – Sleek and modern look"
+   }
+  ],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p53-0.webp",
+    "w": 479,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   },
+   {
+    "f": "p53-1.webp",
+    "w": 560,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-rockerz-trendz-wireless-headphone-black-sabre/"
+ },
+ {
+  "id": 52,
+  "slug": "boat-rockerz-summit-bt-neckband-w-30h-playtime-dual-pairing-enx-tech-btv5-3",
+  "name": "boAt Rockerz Summit Bt Neckband",
+  "sub": "30H Playtime, Dual Pairing, ENx Tech & BT v5.3",
+  "brand": "boAt",
+  "cat": "NeckBands",
+  "tag": "",
+  "price": 799,
+  "inStock": true,
+  "features": [],
+  "specs": [
+   [
+    "Color",
+    "Classic Black"
+   ],
+   [
+    "Color Family",
+    "Black"
+   ],
+   [
+    "Type",
+    "Earbuds (Neckband style)"
+   ],
+   [
+    "Wireless",
+    "Yes (Bluetooth)"
+   ],
+   [
+    "Net Quantity",
+    "1 BT Neckband"
+   ]
+  ],
+  "about": "",
+  "img": [
+   {
+    "f": "p52-0.webp",
+    "w": 390,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   },
+   {
+    "f": "p52-1.webp",
+    "w": 383,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-rockerz-summit-bt-neckband-w-30h-playtime-dual-pairing-enx-tech-btv5-3/"
+ },
+ {
+  "id": 46,
+  "slug": "boat-rockerz-421-bluetooth-headphone-with-mic-40-hours-playback",
+  "name": "boAt Rockerz 421 Bluetooth Headphone",
+  "sub": "Mic (40 Hours Playback",
+  "brand": "boAt",
+  "cat": "Headphones",
+  "tag": "",
+  "price": 1399,
+  "inStock": true,
+  "features": [],
+  "specs": [
+   [
+    "Brand",
+    "boAt"
+   ],
+   [
+    "Model Series",
+    "Rockerz 421"
+   ],
+   [
+    "Model Number",
+    "Rockerz 421"
+   ],
+   [
+    "Device Type",
+    "Headphone"
+   ],
+   [
+    "Suitable For",
+    "Entertainment | Gaming"
+   ],
+   [
+    "Form Factor",
+    "Over-Ear"
+   ],
+   [
+    "Orientation Type",
+    "Over Ear"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth, Version 5.4"
+   ],
+   [
+    "Battery Life",
+    "20 Hours"
+   ],
+   [
+    "Fast Charging",
+    "No"
+   ],
+   [
+    "Noise Cancellation",
+    "Environmental Noise Cancellation"
+   ],
+   [
+    "Voice Assistant",
+    "Google | Siri"
+   ],
+   [
+    "USP",
+    "boAt Signature Sound, BEAST Mode, 40 ms Low Latency"
+   ],
+   [
+    "Warranty",
+    "12 Months Warranty"
+   ]
+  ],
+  "about": "",
+  "img": [
+   {
+    "f": "p46-0.webp",
+    "w": 481,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   },
+   {
+    "f": "p46-1.webp",
+    "w": 560,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-rockerz-421-bluetooth-headphone-with-mic-40-hours-playback/"
+ },
+ {
+  "id": 40,
+  "slug": "boat-rockerz-210-neckband-with-active-noise-cancellation",
+  "name": "boAt Rockerz 210 Neckband",
+  "sub": "Active Noise Cancellation",
+  "brand": "boAt",
+  "cat": "NeckBands",
+  "tag": "",
+  "price": 1499,
+  "inStock": true,
+  "features": [],
+  "specs": [
+   [
+    "Brand",
+    "boAt"
+   ],
+   [
+    "Model Series",
+    "Rockerz 210"
+   ],
+   [
+    "Model Number",
+    "Rockerz 210"
+   ],
+   [
+    "Device Type",
+    "Wireless Earphone"
+   ],
+   [
+    "Suitable For",
+    "Entertainment | Gaming | Travel"
+   ],
+   [
+    "Form Factor",
+    "In-Ear"
+   ],
+   [
+    "Orientation Type",
+    "In Ear"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth, Version 5.3"
+   ],
+   [
+    "Battery Life",
+    "40 Hours"
+   ],
+   [
+    "Fast Charging",
+    "Yes"
+   ],
+   [
+    "Noise Cancellation",
+    "Active Noise Cancellation"
+   ],
+   [
+    "Voice Assistant",
+    "Yes"
+   ],
+   [
+    "USP",
+    "AI-ENx Technology, Google Fast Pairing, 60 ms Low Latency"
+   ],
+   [
+    "Warranty",
+    "12 Months Warranty"
+   ]
+  ],
+  "about": "",
+  "img": [
+   {
+    "f": "p40-0.webp",
+    "w": 477,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   },
+   {
+    "f": "p40-1.webp",
+    "w": 560,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-rockerz-210-neckband-with-active-noise-cancellation/"
+ },
+ {
+  "id": 34,
+  "slug": "boat-rockerz-200-neckband-with-environmental-noise-cancellation",
+  "name": "boAt Rockerz 200 Neckband",
+  "sub": "Environmental Noise Cancellation",
+  "brand": "boAt",
+  "cat": "NeckBands",
+  "tag": "",
+  "price": 899,
+  "inStock": true,
+  "features": [],
+  "specs": [
+   [
+    "Brand",
+    "boAt"
+   ],
+   [
+    "Model Series",
+    "Rockerz 200"
+   ],
+   [
+    "Model Number",
+    "Rockerz 200"
+   ],
+   [
+    "Device Type",
+    "Wireless Earphone"
+   ],
+   [
+    "Suitable For",
+    "Entertainment"
+   ],
+   [
+    "Form Factor",
+    "In-Ear"
+   ]
+  ],
+  "about": "",
+  "img": [
+   {
+    "f": "p34-0.webp",
+    "w": 560,
+    "h": 557,
+    "opaque": true,
+    "dark": false
+   },
+   {
+    "f": "p34-1.webp",
+    "w": 560,
+    "h": 544,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-rockerz-200-neckband-with-environmental-noise-cancellation/"
+ },
+ {
+  "id": 30,
+  "slug": "boat-groovebox-portable-speaker",
+  "name": "boAt GrooveBox Portable Speaker",
+  "sub": "",
+  "brand": "boAt",
+  "cat": "Speakers",
+  "tag": "",
+  "price": 1299,
+  "inStock": true,
+  "features": [],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p30-0.webp",
+    "w": 560,
+    "h": 232,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-groovebox-portable-speaker/"
+ },
+ {
+  "id": 22,
+  "slug": "boat-airdopes-pulse-true-wireless-earbuds",
+  "name": "boAt Airdopes Pulse True Wireless Earbuds",
+  "sub": "",
+  "brand": "boAt",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 999,
+  "inStock": true,
+  "features": [],
+  "specs": [
+   [
+    "Brand",
+    "boAt"
+   ],
+   [
+    "Model",
+    "Airdopes Pulse"
+   ],
+   [
+    "Design",
+    "TWS (True Wireless Stereo) Earbuds"
+   ],
+   [
+    "Type",
+    "In-Ear"
+   ],
+   [
+    "Connectivity",
+    "Wireless (Bluetooth)"
+   ]
+  ],
+  "about": "",
+  "img": [
+   {
+    "f": "p22-0.webp",
+    "w": 491,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   },
+   {
+    "f": "p22-1.webp",
+    "w": 560,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-airdopes-pulse-true-wireless-earbuds/"
+ },
+ {
+  "id": 20,
+  "slug": "boat-airdopes-141-tws-earbuds",
+  "name": "boAt Airdopes 141 TWS Earbuds",
+  "sub": "",
+  "brand": "boAt",
+  "cat": "Earpods",
+  "tag": "",
+  "price": 1299,
+  "inStock": true,
+  "features": [],
+  "specs": [],
+  "about": "",
+  "img": [
+   {
+    "f": "p20-0.webp",
+    "w": 417,
+    "h": 560,
+    "opaque": true,
+    "dark": false
+   }
+  ],
+  "orig": "https://shop-kart.com/product/boat-airdopes-141-tws-earbuds/"
+ }
+]
