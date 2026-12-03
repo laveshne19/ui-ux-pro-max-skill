@@ -1,0 +1,25 @@
+# Shop Kart
+
+> Shop Kart is an online gadget store in India selling earbuds, smartwatches, headphones, neckbands, speakers, power banks and chargers from Noise, boAt, Ambrane, JBL. 107 products. Prices in Indian rupees. Cash on delivery, cards, PayPal and bank transfer are accepted.
+
+## Key facts
+
+- Categories: Earpods (38), Smartwatches (39), Headphones (10), Adapters & Power Banks (12), Neckbands (6), Speakers (2). Coming soon: Soundbars, Tablets, Gift Combos.
+- Brands: Noise (94), boAt (10), Ambrane (2), JBL (1)
+- Price range: ₹799 to ₹14,999
+- Payments: Visa, Mastercard, PayPal, bank transfer, cash on delivery
+
+## Pages
+
+- [Shop all products](https://shop-kart.com/shop.html)
+- [Earpods](https://shop-kart.com/category/earpods.html): True wireless earbuds with ANC, long playtime and low-latency modes.
+- [Smartwatches](https://shop-kart.com/category/smartwatches.html): AMOLED smartwatches and fitness trackers for every wrist and every workout.
+- [Headphones](https://shop-kart.com/category/headphones.html): Over-ear headphones with deep sound, noise cancellation and marathon battery life.
+- [Adapters & Power Banks](https://shop-kart.com/category/adapters-power-banks.html): Power banks, GaN chargers and cables to keep every device topped up.
+- [Neckbands](https://shop-kart.com/category/neckbands.html): Wireless neckbands built for workouts, commutes and long calls.
+- [Speakers](https://shop-kart.com/category/speakers.html): Portable Bluetooth speakers for home, travel and parties.
+- [Payments](https://shop-kart.com/payments.html)
+- [Shipping and delivery](https://shop-kart.com/shipping-delivery.html)
+- [Returns](https://shop-kart.com/returns.html)
+- [FAQ](https://shop-kart.com/faq.html)
+- [Contact](https://shop-kart.com/contact.html)
